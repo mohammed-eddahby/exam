@@ -1,0 +1,74 @@
+.h11{
+    color:#5BADFF;
+    text-align: center;
+}
+
+body{
+    background-color: black;
+   
+}
+
+.google h1{
+    color: white;
+}
+
+.google h4{
+    color: #8491A0;
+}
+
+.google{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+    gap:20px;
+
+}
+
+.google p{
+    color: #8491A0;
+}
+
+.google1{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.google2{
+    display: flex;
+}
+
+p{
+    color: #8491A0;
+}
+
+.apple1 h1{
+    color: white;
+}
+
+
+
+
+.apple1{
+    display: flex;
+    align-items: center;
+    gap :20px;
+}
+
+.apple2{
+    display: flex;
+}
+
+.apple2 h4{
+    color: #8491A0;
+}
+
+.Apple{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+    gap:20px;
+}
